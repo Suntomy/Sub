@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ADEGAN95"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#14213D"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SUBSCRIPTION CENTER"
+            android:textSize="17sp"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Your Membership"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <RadioGroup
+            android:id="@+id/subscriptionPlans"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/monthly"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Monthly - NGN 5,000"/>
+
+            <RadioButton
+                android:id="@+id/quarterly"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Quarterly - NGN 12,000"/>
+
+            <RadioButton
+                android:id="@+id/annual"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Annual - NGN 40,000"/>
+
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Available payment services"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/googlePlayButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Continue with Google Play"/>
+
+        <Button
+            android:id="@+id/paystackButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Paystack"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/flutterwaveButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Flutterwave"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/paymentStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subscription: Inactive"
+            android:padding="18dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Merchant contact: adegan95@yahoo.com"
+            android:gravity="center"
+            android:padding="15dp"/>
+
+    </LinearLayout>
+</ScrollView>
