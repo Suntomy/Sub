@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FIND YOUR OWN</title>
+
+<style>
+body {
+  background: #101820;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 30px 15px;
+}
+h1 { color: #00e5ff; }
+button {
+  background: #00bcd4;
+  border: 0;
+  padding: 13px 22px;
+  border-radius: 8px;
+  margin: 10px;
+  cursor: pointer;
+}
+#files {
+  margin-top: 25px;
+  text-align: left;
+}
+.file {
+  background: #263746;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+a { color: #00e5ff; }
+</style>
+</head>
+
+<body>
+
+<h1>FIND YOUR OWN</h1>
+<p>Find, select and link your Android files.</p>
+
+<button onclick="document.getElementById('picker').click()">
+Find Your Files
+</button>
+
+<input type="file" id="picker" multiple hidden>
+
+<div id="files"></div>
+
+<script>
+const picker = document.getElementById("picker");
+const output = document.getElementById("files");
+
+picker.addEventListener("change", function() {
+  output.innerHTML = "";
+
+  Array.from(picker.files).forEach(file => {
+    const url = URL.createObjectURL(file);
+
+    const item = document.createElement("div");
+    item.className = "file";
+
+    const name = document.createElement("p");
+    name.textContent = file.name;
+
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = file.name;
+    link.textContent = "Open / Download File";
+
+    item.appendChild(name);
+    item.appendChild(link);
+    output.appendChild(item);
+  });
+});
+</script>
+
+</body>
+</html>
